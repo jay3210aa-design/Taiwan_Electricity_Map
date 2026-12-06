@@ -1,6 +1,6 @@
 {
-  "fetchTime": "2026-12-06T18:11:07.495030+08:00",
-  "error": "d006001 FAIL: HTTPSConnectionPool(host='service.taipower.com.tw', port=443): Read timed out. (read timeout=30)",
+  "fetchTime": "2026-12-07T02:46:13.488614+08:00",
+  "error": "d006001 FAIL: d006001 無法辨識格式，top_keys=['DateTime', 'aaData']",
   "fuels": [],
   "regions": {
     "北區": 0.0,
