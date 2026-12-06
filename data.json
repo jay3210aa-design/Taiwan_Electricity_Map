@@ -1,5 +1,5 @@
 {
-  "fetchTime": "2026-12-06T04:25:42.336535+08:00",
+  "fetchTime": "2026-12-06T09:51:49.715499+08:00",
   "error": "d006001 FAIL: HTTPSConnectionPool(host='service.taipower.com.tw', port=443): Read timed out. (read timeout=30)",
   "fuels": [],
   "regions": {
