@@ -1,5 +1,5 @@
 {
-  "fetchTime": "2027-01-01T12:07:10.553477+08:00",
+  "fetchTime": "2027-01-01T20:48:38.828398+08:00",
   "error": "d006001 FAIL: d006001 無法辨識格式，top_keys=['DateTime', 'aaData']",
   "fuels": [],
   "regions": {
